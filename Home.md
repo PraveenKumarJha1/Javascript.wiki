@@ -1,5 +1,1 @@
-# # ## Welcome to the Javascript wiki!
-## ggg**
-***
-**
-> 1. 1. 
+Welcome to the Javascript wiki!
